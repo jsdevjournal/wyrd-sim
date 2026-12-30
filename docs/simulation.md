@@ -1,12 +1,12 @@
 # How today's simulation works
 
-Audited against [the original simulation](https://github.com/jsdevjournal/wyrd-sim/blob/5018123af007b75ee1cc82a62223d7b9a2125f20/world.js). Keep this page aligned with changes to the model.
+See [the simulation source](../world.js). Keep this page aligned with changes to the model.
 
 | File | Responsibility |
 |---|---|
 | [world.js](../world.js) | World creation, distance, perception, decisions, movement, meals and events |
 | [ui.js](../ui.js) | Clock scheduling, rendering, roster, controls and browser saves |
-| [index.html](../index.html) | Thai labels, layout and script order. Load world before UI. |
+| [index.html](../index.html) | English labels, layout and script order. Load world before UI. |
 | [map.webp](../map.webp) | Decorative background. Movement uses abstract coordinates. |
 | [wrangler.jsonc](../wrangler.jsonc) and [.assetsignore](../.assetsignore) | Cloudflare static hosting configuration. GitHub source is separate from hosting. |
 

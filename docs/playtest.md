@@ -6,7 +6,7 @@
 
 ## Prepare
 
-Start with three people who have not seen the simulation. Use the same commit and a clean browser profile for each. Include one phone and one desktop. The interface is in Thai. Either invite Thai readers or supply the [label glossary](../README.md) and note that assistance. Keep the storyboard and expected answers hidden. Use anonymous notes. Ask first if you want to record a session.
+Start with three people who have not seen the simulation. Use the same commit and a clean browser profile for each. Include one phone and one desktop. Keep the storyboard and expected answers hidden. Use anonymous notes. Ask first if you want to record a session.
 
 ## Facilitate
 

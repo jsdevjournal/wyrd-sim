@@ -1,6 +1,6 @@
 # Working on WYRD
 
-Use English for new project documents, code comments, commit messages and handoffs. The prototype currently has Thai player-facing labels. Preserve them during unrelated work and keep the README glossary in sync.
+Use English throughout the project, including player-facing text, logs, documentation, comments, commits and handoffs.
 
 ## Before editing
 

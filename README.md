@@ -28,13 +28,6 @@ python3 -m http.server 8000 --bind 127.0.0.1
 
 Open [localhost](http://127.0.0.1:8000/). Select a slime, use 4× until it has tasted both fruits, then pause. Note its two estimates, swap mana once and resume. Follow the next few meals. The simulation pauses in hidden tabs. Saves stay in the current browser and origin when storage is available. Confirming reset replaces the previous world.
 
-| Current Thai UI | English |
-|---|---|
-| ติดตามสไลม์ · ความจำเรื่องอาหาร | Follow a slime · Food memory |
-| ผลทับทิม · ผลคราม | Ruby fruit · Indigo fruit |
-| หยุด · เล่น · สลับมานา | Pause · Play · Swap mana |
-| บันทึกของโลก · วิธีทดลอง · เริ่มใหม่ | World log · How to experiment · Reset |
-
 ## Continue the project
 
 - **Owner** — Review the [open design decisions](docs/design.md#open-decisions) after playing.

@@ -36,8 +36,8 @@ Playable browser prototype with six slimes, two fruits, individual estimates, a 
 | Date | Status | Decision and reason |
 |---|---|---|
 | 2026-12-31 | Owner direction | Keep the fantasy experiment small, browser-based and free to try. Preserve autonomous choices and learning through experience. |
-| 2026-12-31 | Owner direction | English is the primary project language. Keep durable handoffs in Git. |
-| 2026-12-31 | Current implementation | Plain HTML, CSS and JavaScript with Thai UI. Static hosting configuration exists. Cloud deployment is unverified. |
+| 2026-12-31 | Owner direction | Use English throughout the project, including the game interface. Keep durable handoffs in Git. |
+| 2026-12-31 | Current implementation | Plain HTML, CSS and JavaScript with English UI. Static hosting configuration exists. Cloud deployment is unverified. |
 | 2026-12-31 | Proposed | Test player understanding before adding systems. The six slimes are an experiment, not a permanent cast decision. |
 
 When a decision changes, add a dated row with the evidence and affected task. Keep rejected ideas out of the active implementation queue.
